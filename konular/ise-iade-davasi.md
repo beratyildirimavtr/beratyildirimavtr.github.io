@@ -19,7 +19,7 @@ Bu davanın temel amacı, işçiyi haksız fesihe karşı korumak ve işveren ü
 
 ---
 
-### 2. İŞE İADE DAVASI AÇABİLMENİN 6 TEMEL ŞARITI (İŞ KANUNU m. 18)
+### 2. İŞE İADE DAVASI AÇABİLMENİN 6 TEMEL ŞARTI (İŞ KANUNU m. 18)
 
 Her işten çıkarılan işçi doğrudan işe iade davası açamaz. Kanun koyucu, iş güvencesi hükümlerinden yararlanabilmek için belirli asgari şartlar öngörmüştür.
 
@@ -62,18 +62,6 @@ yapılan fesih sırf bu usul eksiklikleri nedeniyle dahi **geçersiz sayılır**
 
 #### B) Hak Düşürücü Süreler ve Aşama Akışı (İş Kanunu m. 20/1):
 
-```
-[İşten Çıkarılma / Fesih Bildirimi]
-               │
-               ▼ (En geç 1 AY içinde)
-[Adliye Arabuluculuk Bürosuna Başvuru]
-               │
-               ▼ (Anlaşamama Son Tutanağı Düzenlenmesi)
-               │
-               ▼ (Son Tutanaktan İtibaren En Geç 2 HAFTA İçinde)
-[İş Mahkemesinde İşe İade Davası Açılması]
-```
-
 **Kanun Metni Hükmü (İş Kanunu m. 20/1):**
 > *"İş sözleşmesi feshedilen işçi, fesih bildiriminde sebep gösterilmediği veya gösterilen sebebin geçerli bir sebep olmadığı iddiası ile fesih bildiriminin tebliği tarihinden itibaren bir ay içinde işe iade talebiyle, İş Mahkemeleri Kanunu hükümleri uyarınca arabulucuya başvurmak zorundadır. Arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde, son tutanağın düzenlendiği tarihten itibaren, iki hafta içinde iş mahkemesinde dava açılabilir..."*
 
@@ -82,19 +70,6 @@ yapılan fesih sırf bu usul eksiklikleri nedeniyle dahi **geçersiz sayılır**
 ### 5. İŞE İADE DAVASININ KAZANILMASI VE HUKUKİ SONUÇLARI (İŞ KANUNU m. 21)
 
 Mahkeme feshin geçersizliğine ve işçinin işe iadesine karar verdiğinde, sürecin devamı için kanuni başvuru adımları başlar.
-
-```
-[Kesinleşen Mahkeme Kararının Tebliği]
-               │
-               ▼ (10 İŞ GÜNÜ İçinde)
-[İşçinin İşverene İşe Başlama Başvurusu Yapması]
-               │
-               ├──────────────────────────────────────────┐
-               ▼ (İşveren 1 AY İçinde İşe Başlatırsa)     ▼ (İşveren 1 AY İçinde İşe Başlatmazsa)
-   - 4 Aya kadar Boşta Geçen Süre Ücreti ödenir.     - En az 4, en çok 8 aylık İşe Başlatmama Tazminatı,
-   - İşe devam edilir.                                - 4 Aya kadar Boşta Geçen Süre Ücreti,
-                                                      - Kıdem ve İhbar Tazminatı farkları ödenir.
-```
 
 **Kanun Metni Hükmü (İş Kanunu m. 21/1-3):**
 > *"İşverence geçerli sebep gösterilmediği veya gösterilen sebebin geçerli olmadığı mahkemece... tespit edilerek feshin geçersizliğine karar verildiğinde, işveren, işçiyi bir ay içinde işe başlatmak zorundadır. İşçiyi başvurusu üzerine işveren bir ay içinde işe başlatmaz ise, işçiye en az dört aylık ve en çok sekiz aylık ücreti tutarında tazminat ödemekle yükümlü olur... Kararın kesinleşmesine kadar çalıştırılmadığı süre için işçiye en çok dört aya kadar doğmuş bulunan ücret ve diğer hakları ödenir."*
