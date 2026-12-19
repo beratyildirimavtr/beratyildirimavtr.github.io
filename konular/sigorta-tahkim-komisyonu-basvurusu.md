@@ -17,20 +17,6 @@ Trafik kazasından sonra sigorta şirketi hasarınızı eksik mi ödedi? Kaskonu
 - Başvuru ücreti 600 TL’den başlar (16 Temmuz 2026’dan beri).
 - Karar genellikle en geç 4 ay içinde çıkar.
 
-Bu yazıdakiler
-
-1. [Sigorta Tahkim Komisyonu nedir?](#nedir)
-2. [Hangi konularda başvurulur?](#hangi)
-3. [Önce sigorta şirketine başvuru](#once)
-4. [Başvuru adım adım](#nasil)
-5. [Güncel başvuru ücretleri](#ucret)
-6. [Süreç ne kadar sürer?](#surec)
-7. [Karara itiraz ve parasal sınırlar](#itiraz)
-8. [Başvuruyu ne zamana kadar yapmalıyım?](#zaman)
-9. [Baştan sona örnek](#ornek)
-10. [En sık yapılan hatalar](#hata)
-11. [Sık sorulan sorular](#sss)
-
 ## Sigorta Tahkim Komisyonu nedir?
 
 Sigorta şirketleriyle sigortalılar arasındaki anlaşmazlıkları, mahkemeye gerek kalmadan çözen bir kurumdur. Dosyanıza sigorta hukukunu bilen bağımsız “hakemler” bakar. 5684 sayılı Sigortacılık Kanunu’nun 30. maddesi bu sistemi düzenler.
