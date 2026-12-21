@@ -1,12 +1,9 @@
 ---
 baslik: "Mükerrir Nedir? Mükerrir Ne Demek?"
 grup: ceza-hukuku
-sira: 02
+sira: 002
 aciklama: "Mükerrir olmak bir kişinin daha önce işlediği bir suçtan dolayı kesinleşmiş mahkûmiyet kararı bulunmasına rağmen belirli süreler içinde yeniden bir suç işlemesi halidir."
 ---
-
-Bir ceza hukukçusu ve savunma avukatı gözüyle; Türk Ceza Kanunu’nun 58. maddesinde düzenlenen **"Suçta Tekerrür ve Özel Tehlikeli Suçlular"** kurumu ile 5275 sayılı **Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 108. maddesinde** yer alan infaz rejimini inceleyerek herkesin kolayca anlayabileceği bir dille hazırlanmış incelememi aşağıda bilgilerinize sunuyorum:
-
 ---
 
 # CEZA HUKUKUNDA MÜKERRİRLİK (TEKERRÜR) NEDİR? ŞARTLARI, SONUÇLARI VE İNFAZ REJİMİ
