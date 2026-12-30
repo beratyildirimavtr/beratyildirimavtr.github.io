@@ -43,7 +43,10 @@ module.exports = function (eleventyConfig) {
     address: { "@type": "PostalAddress", streetAddress: iletisim.adres, addressLocality: "Osmaniye", addressCountry: "TR" },
     areaServed: "TR", inLanguage: "tr",
     founder: { "@type": "Person", name: site.yazar },
-    memberOf: { "@type": "Organization", name: iletisim.baro }
+        memberOf: { "@type": "Organization", name: iletisim.baro },
+    hasMap: iletisim.haritaLink,
+    sameAs: [iletisim.haritaLink],
+    geo: { "@type": "GeoCoordinates", latitude: 37.064982, longitude: 36.236458 }
   }));
 
   eleventyConfig.addFilter("tarihTR", (d) => {
