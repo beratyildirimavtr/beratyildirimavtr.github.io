@@ -75,6 +75,7 @@
 <div class="steps" aria-hidden="true"><i></i><i></i><i></i></div>
 <footer class="site"><div class="wrap">
   <div class="row"><span>© {{ site.yil }} {{ iletisim.unvan }}</span><a href="/gizlilik/">Gizlilik Politikası</a><a href="/kvkk/">KVKK Aydınlatma Metni</a></div>
+    <p>{{ iletisim.adres }} · Tel: {{ iletisim.telefon }}</p>
   <p>Bu sitedeki içerikler genel bilgilendirme amaçlıdır; somut bir olay için hukuki danışmanlık yerine geçmez.</p>
 </div></footer>
 {% if site.cloudflareToken %}<script>(function(){var d=0;function y(){if(d)return;d=1;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "{{ site.cloudflareToken }}"}');document.body.appendChild(s)}["pointerdown","keydown","scroll","touchstart"].forEach(function(e){addEventListener(e,y,{once:true,passive:true})});setTimeout(y,6000)})();</script>{% endif %}
