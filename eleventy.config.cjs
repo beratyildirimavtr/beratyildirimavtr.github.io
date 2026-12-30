@@ -38,15 +38,15 @@ module.exports = function (eleventyConfig) {
   }));
   eleventyConfig.addFilter("jsonldAna", (site, iletisim) => jsonld({
     "@context": "https://schema.org", "@type": "LegalService",
-    name: site.yazar, url: site.url + "/", image: site.url + "/icon-192.png", logo: site.url + "/icon-192.png",
+    name: site.ad, url: site.url + "/", image: site.url + "/icon-192.png", logo: site.url + "/icon-192.png",
     telephone: iletisim.telefonLink, email: iletisim.eposta,
     address: { "@type": "PostalAddress", streetAddress: iletisim.adres, addressLocality: "Osmaniye", addressCountry: "TR" },
     areaServed: "TR", inLanguage: "tr",
     founder: { "@type": "Person", name: site.yazar },
-        memberOf: { "@type": "Organization", name: iletisim.baro },
+    memberOf: { "@type": "Organization", name: iletisim.baro },
     hasMap: iletisim.haritaLink,
     sameAs: [iletisim.haritaLink],
-    geo: { "@type": "GeoCoordinates", latitude: 37.064982, longitude: 36.236458 }
+    geo: { "@type": "GeoCoordinates", latitude: iletisim.enlem, longitude: iletisim.boylam }
   }));
 
   eleventyConfig.addFilter("tarihTR", (d) => {
