@@ -2,7 +2,7 @@
 baslik: "Tutukluğa İtiraz Nasıl Yapılır?"
 grup: ceza-hukuku
 sira: 01
-aciklama: ""
+aciklama: "Tutuklama kararına karşı itiraz dilekçesinde nelere dikkat edilmelidir, itiraz nasıl yapılır sorularını bu yazımızda cevapladık"
 ---
 
 # TUTUKLULUĞA İTİRAZ NASIL YAPILIR?
